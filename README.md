@@ -1,6 +1,6 @@
 <div align="center">
 
-# IHOR ZHVAKIN
+# RUNLITH
 
 ### Elevator Engineering · Embedded Systems · Industrial HMI
 
