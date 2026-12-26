@@ -8,6 +8,8 @@
 
 I build tools that connect real equipment, diagnostics and software, with an emphasis on maintainability and clear information for the technician.
 
+**AI-assisted development:** Project code is created with the help of AI tools. I define the technical requirements, guide the development, and review and test the results before use.
+
 ![ESP32](https://img.shields.io/badge/ESP32-0F172A?style=for-the-badge&logo=espressif&logoColor=white) ![ESP-IDF](https://img.shields.io/badge/ESP--IDF-0F766E?style=for-the-badge) ![LVGL](https://img.shields.io/badge/LVGL-2563EB?style=for-the-badge) ![C/C++](https://img.shields.io/badge/C%20%2F%20C%2B%2B-334155?style=for-the-badge) ![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
 
 </div>
